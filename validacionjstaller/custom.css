@@ -1,0 +1,25 @@
+:root {
+    /* COLORES */
+    --color-primario: #667eea;
+    --color-secundario: #764ba2;
+    --color-fondo: linear-gradient(135deg, #667eea, #764ba2);
+    --color-blanco: #ffffff;
+    --color-texto: #333;
+    --color-label: #555;
+    --color-borde: #ddd;
+    --color-error: #e74c3c;
+    --color-error-bg: #fff5f5;
+
+    /* SOMBRAS */
+    --sombra-card: 0 15px 40px rgba(0,0,0,0.15);
+    --sombra-boton: 0 10px 20px rgba(0,0,0,0.2);
+    --sombra-focus: 0 0 0 3px rgba(102,126,234,0.2);
+
+    /* BORDES */
+    --radio-general: 16px;
+    --radio-input: 8px;
+    --radio-boton: 10px;
+
+    /* TRANSICIONES */
+    --transicion: all 0.3s ease;
+}
